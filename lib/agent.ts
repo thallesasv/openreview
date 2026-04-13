@@ -79,7 +79,7 @@ export const createAgent = (
     .join("\n\n");
 
   return new DurableAgent({
-    model: "anthropic/claude-sonnet-4.6",
+    model: "openai/gpt-4.1",
     system,
     tools: {
       bash: createBashTool(sandboxId),
